@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel CESA - Marketplace ITVER</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            itver: { primary: '#003366', light: '#004a99', dark: '#001f3f', secondary: '#0077cc', accent: '#00aaff', gold: '#c9a227' }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+
+  <main class="pt-20 pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Header Admin -->
+      <div class="bg-gradient-to-r from-blue-900 to-blue-700 rounded-2xl p-6 mb-6 text-white shadow-lg">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center">
+                ${ICONS.shield}
+              </div>
+              <h1 class="text-2xl font-bold">Panel de Administracion CESA</h1>
+            </div>
+            <p class="text-blue-200 text-sm">Comite Ejecutivo de la Sociedad de Alumnos - Instituto Tecnologico de Veracruz</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="text-right hidden sm:block">
+              <p class="text-xs text-blue-300">Administrador</p>
+              <p class="font-semibold">Admin CESA</p>
+            </div>
+            <div class="avatar-initials w-10 h-10 bg-white/20 text-white text-sm">AC</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tabs de navegacion -->
+      <div class="bg-white rounded-2xl border border-gray-200 mb-6 shadow-sm overflow-hidden">
+        <div class="flex overflow-x-auto">
+          <button class="admin-tab flex items-center gap-2 px-5 py-3.5 text-sm font-semibold bg-blue-900 text-white transition-colors whitespace-nowrap" data-tab="metricas" onclick="switchAdminTab('metricas')">
+            ${ICONS.chart}
+            Metricas MIS
+          </button>
+          <button class="admin-tab flex items-center gap-2 px-5 py-3.5 text-sm font-semibold text-gray-600 hover:bg-gray-100 transition-colors whitespace-nowrap" data-tab="permisos" onclick="switchAdminTab('permisos')">
+            ${ICONS.shield}
+            Permisos de Venta
+          </button>
+          <button class="admin-tab flex items-center gap-2 px-5 py-3.5 text-sm font-semibold text-gray-600 hover:bg-gray-100 transition-colors whitespace-nowrap" data-tab="usuarios" onclick="switchAdminTab('usuarios')">
+            ${ICONS.users}
+            Usuarios
+          </button>
+          <button class="admin-tab flex items-center gap-2 px-5 py-3.5 text-sm font-semibold text-gray-600 hover:bg-gray-100 transition-colors whitespace-nowrap" data-tab="reportes" onclick="switchAdminTab('reportes')">
+            ${ICONS.eye}
+            Reportes
+          </button>
+        </div>
+      </div>
+
+      <!-- Contenido dinamico -->
+      <div id="admin-content">
+        <!-- Se renderiza via JS -->
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+
+  <script src="js/app.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

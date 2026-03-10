@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle de Producto - Marketplace ITVER</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            itver: { primary: '#003366', light: '#004a99', dark: '#001f3f', secondary: '#0077cc', accent: '#00aaff', gold: '#c9a227' }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+
+  <main class="pt-20 pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Producto detalle -->
+      <div id="producto-content">
+        <!-- Se renderiza via JS -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div class="skeleton h-[400px] rounded-2xl"></div>
+          <div class="space-y-4">
+            <div class="skeleton h-8 w-3/4 rounded"></div>
+            <div class="skeleton h-6 w-1/2 rounded"></div>
+            <div class="skeleton h-24 rounded-xl"></div>
+            <div class="skeleton h-32 rounded"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Resenas -->
+      <div id="resenas-container" class="mt-12">
+        <!-- Se renderiza via JS -->
+      </div>
+
+      <!-- Productos relacionados -->
+      <div id="relacionados-container">
+        <!-- Se renderiza via JS -->
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+
+  <script src="js/app.js"></script>
+  <script src="js/producto.js"></script>
+</body>
+</html>

@@ -1,0 +1,347 @@
+1. Introducción
+El Instituto Tecnológico de Veracruz fomenta una cultura de emprendimiento donde los
+alumnos venden productos a sus pares, una actividad actualmente regulada por el Comité
+Ejecutivo de la Sociedad de Alumnos (CESA) mediante permisos físicos. Sin embargo, la falta
+de un canal oficial ha forzado a los vendedores a depender de la "venta a pie" o de redes
+sociales como Facebook y WhatsApp.
+
+Esta dispersión digital genera una problemática crítica: la dificultad para localizar productos
+poco comunes, la saturación de mensajes en grupos no aptos para reseñas y la incertidumbre
+sobre la disponibilidad real de los productos. El proyecto Marketplace Itver surge para
+transformar este mercado informal en un ecosistema digital centralizado que unifique la oferta
+estudiantil y automatice la gestión regulatoria del CESA.
+
+2. Justificación
+La creación de esta plataforma se fundamenta en la eliminación de la "fricción" operativa que
+desincentiva el consumo interno. Basándonos en los pilares de sistemas de información, el
+proyecto se justifica por:
+ ●​ Enfoque TPS (Transaction Processing System): Es necesario automatizar el registro de
+    ventas y la gestión de inventarios para evitar que el cliente espere respuestas de
+    disponibilidad que nunca llegan o tardan demasiado.​
+
+ ●​ Enfoque CRM (Customer Relationship Management): La plataforma resolverá la falta de
+    confianza del consumidor mediante un sistema de reseñas y calificaciones, permitiendo
+    diferenciar "productos buenos de los malos" basándose en la experiencia de la comunidad
+    y no solo en el conocimiento previo.​
+
+ ●​ Enfoque MIS (Management Information System): Para los Reguladores (CESA), el
+    sistema justifica su existencia al sustituir el control manual de permisos por un panel de
+    administración que proporcione métricas reales sobre el comercio interno, facilitando una
+    supervisión eficiente y basada en datos.​
+
+ ●​ Beneficio para vendedores: Permitirá a los emprendedores ampliar su alcance más allá
+    de sus círculos cercanos o publicaciones efímeras en redes sociales, dándoles una vitrina
+    permanente y profesional.​
+3. Objetivo General
+Desarrollar una plataforma web de Marketplace centralizada que funcione como un sistema
+integral (TPS, MIS y CRM) para unificar, automatizar y regular los procesos de compra-venta de
+la comunidad estudiantil del Instituto Tecnológico de Veracruz.
+
+4. Objetivos Específicos
+ ●​ Centralizar las ofertas, implementando un catálogo digital categorizado que reduzca la
+    dispersión de medios de comunicación y facilite la búsqueda de productos comunes y
+    poco comunes.​
+
+ ●​ Diseñar un módulo de retroalimentación y "reviews" que permita a los clientes conocer la
+    calidad del producto y la reputación del vendedor antes de la compra, para asi poder
+    obtener la Validación de Confianza.​
+
+ ●​ Establecer un sistema de gestión de pedidos en tiempo real que indique la disponibilidad
+    de inventario, eliminando la incertidumbre del cliente sobre el estado de sus solicitudes
+    para así exista una Optimización de Respuesta.​
+
+ ●​ Crear un panel de control para el CESA, para la Automatización y Regulación, que
+    permita la validación digital de permisos de venta y la generación de informes estadísticos
+    sobre el mercado interno.​
+
+ ●​ Fomentar el Social Commerce para facilitar un modelo C2C (Consumer-to-Consumer)
+    donde los alumnos puedan registrarse como vendedores cumpliendo con los parámetros
+    de éxito y normativas institucionales establecidos.​
+5. Análisis de Impacto del Sistema
+El despliegue de Marketplace ITVER representa un cambio de paradigma en la gestión del
+comercio interno del Instituto Tecnológico de Veracruz, pasando de una estructura informal y
+fragmentada a una arquitectura de información robusta y estratégica.
+
+5.1 Impacto en la Organización (ITVER y CESA)
+La implementación de este sistema redefine la relación entre la institución y sus
+emprendedores, optimizando los recursos mediante tres ejes tecnológicos: TPS, MIS y CRM.
+ ●​ Eficiencia Operativa: La transición de la gestión de permisos físicos a un formato digital
+    elimina los cuellos de botella administrativos que actualmente enfrenta el CESA. Al
+    automatizar el registro de ventas y la gestión de inventarios (TPS), se reduce
+    drásticamente el tiempo de respuesta, permitiendo que la regulación fluya al ritmo de la
+    demanda digital sin la fricción de la burocracia manual.​
+
+ ●​ Toma de Decisiones Basada en Datos: A través del enfoque MIS, el panel de control para
+    el CESA transforma la intuición en métricas reales. El sistema permitirá identificar
+    temporadas de alta demanda, categorías de productos con mayor rotación y el volumen
+    total de transacciones. Esto faculta a los reguladores para diseñar políticas de fomento al
+    emprendimiento basadas en evidencia estadística y no solo en observación empírica.​
+
+ ●​ Reducción de Costos y Recursos: Existe un ahorro tangible en recursos físicos, como la
+    papelería utilizada para permisos. No obstante, el mayor ahorro es el costo de
+    oportunidad; los estudiantes y miembros del CESA recuperan tiempo productivo al
+    eliminar la "venta a pie" ineficiente y la búsqueda manual de productos.​
+
+ ●​ Ventaja Competitiva Institucional: Al centralizar su mercado informal en una plataforma
+    profesional, el ITVER se posiciona como una institución de vanguardia en transformación
+    digital frente a otros tecnológicos del país. Este ecosistema demuestra la capacidad de la
+    institución para aplicar soluciones de ingeniería de software a problemas sociales internos.​
+
+ ●​ Gestión e Integración de Actores: El sistema unifica en un solo entorno a vendedores,
+    compradores y reguladores. Esta integración asegura que todos los participantes operen
+    bajo las mismas reglas y parámetros de éxito, fortaleciendo la cohesión de la comunidad
+    tecnológica.
+5.2 Impacto en la Sociedad y el Mercado
+Fuera del ámbito administrativo, Marketplace ITVER actúa como un catalizador de cultura
+digital y preparación profesional para el mercado global.
+●​ Transformación Digital y Formalización: El proyecto cumple una función educativa
+   crítica al formalizar el comercio informal. Al obligar al uso de catálogos categorizados,
+   sistemas de reseñas y gestión de pedidos, los alumnos se familiarizan con estándares
+   profesionales de e-commerce que encontrarán en el mundo laboral.​
+
+●​ Globalización y Contexto Local: Aunque el mercado es interno, la dinámica C2C
+   (Consumer-to-Consumer) implementada prepara al estudiante para las economías de
+   plataforma globales. El uso de una vitrina permanente y profesional enseña conceptos de
+   posicionamiento y reputación digital que son transversales a cualquier mercado
+   internacional.
+●​ Riesgos Asociados y Estrategias de Mitigación:
+    ○​ Privacidad de Datos: El manejo de información de los estudiantes requiere
+        protocolos de seguridad robustos. Mitigación: Implementación de encriptación de
+        datos y políticas de privacidad alineadas con la normativa institucional.
+    ○​ Seguridad en Transacciones Físicas: Al ser una plataforma para concretar ventas
+        que se entregan físicamente, existe el riesgo de incidentes en el campus. Mitigación:
+        Fomentar "puntos de entrega seguros" dentro del instituto y utilizar el sistema de
+        reseñas (CRM) para identificar comportamientos sospechosos o de baja reputación.
+    ○​ Brechas de Mal Uso: Riesgo de venta de productos no autorizados o prohibidos por
+        el reglamento. Mitigación: Validación digital obligatoria de permisos por parte del
+        CESA y moderación algorítmica de palabras clave en el catálogo.
+6. Arquitectura Técnica e Infraestructura
+Para garantizar la eliminación de la "fricción" operativa y soportar el enfoque de sistemas de
+información propuesto, se define la siguiente base tecnológica:
+
+6.1 Infraestructura en la Nube
+Se recomienda una arquitectura Serverless (Sin servidor) basada en AWS (Amazon Web
+Services) o Firebase (Google Cloud). Este modelo permite que el sistema escale
+automáticamente durante temporadas de alta demanda (como inicios de semestre o eventos
+institucionales) y mantenga costos mínimos en períodos de baja actividad.
+
+   ●​ Alojamiento en la Nube (Cloud Hosting): Utilizar servicios como AWS (Amazon Web
+      Services), Google Cloud Platform (GCP) o Microsoft Azure. Esto permite pagar por lo
+      que se usa y escalar si el tráfico aumenta.
+   ●​ Servidor de Base de Datos: Separado del servidor de la aplicación para mayor
+      seguridad y rendimiento.
+   ●​ Almacenamiento de Archivos (Object Storage): Un servicio tipo AWS S3 para guardar
+      las imágenes de los productos, comprobantes y permisos del CESA sin sobrecargar el
+      servidor principal.
+   ●​ Red de Distribución de Contenidos (CDN): Para cargar rápidamente las imágenes del
+      catálogo sin importar desde qué parte del campus se conecten los alumnos.
+
+6.1.1 Componentes del Sistema
+   ●​ Frontend: Aplicación Web Progresiva (PWA) que permite el acceso desde cualquier
+      navegador con una experiencia similar a una App nativa.
+   ●​ Backend: API RESTful que centraliza la lógica de negocio (gestión de pedidos e
+      inventarios).
+   ●​ Base de Datos: Relacional para asegurar la integridad de las transacciones (TPS) y el
+      registro de permisos del CESA.
+   ●​ Integraciones (APIs): * Auth: Conexión con el correo institucional (OAuth2) para
+      validar la identidad estudiantil.
+          ○​ Notificaciones: Servicio de Push/Email para alertas de disponibilidad y estados
+              de pedido.
+
+6.2 Especificaciones de Hardware
+   ●​ Stack Tecnológico Sugerido:
+         ○​ Frontend: React.js o Next.js (por su SEO y velocidad).
+         ○​ Backend: Node.js (Express) para alta concurrencia.
+         ○​ Base de Datos: PostgreSQL (almacenamiento de transacciones y reseñas).
+Al ser una plataforma basada en la nube, el ITVER o los desarrolladores no necesitan adquirir
+servidores físicos. El hardware involucrado se centra en los usuarios finales:
+
+   ●​ Del lado del Servidor: Servidores virtualizados proporcionados por el proveedor de la
+      nube.
+   ●​ Dispositivos de Usuario: Compatible con Smartphones (Android/iOS) y Laptops con
+      navegadores modernos (Chrome, Safari, Firefox).
+   ●​ Del lado del Regulador (CESA): Computadoras de escritorio o laptops en las oficinas
+      del comité para la revisión cómoda del panel de administración.
+
+
+6.3 Especificaciones de Software
+Para garantizar un desarrollo moderno, seguro y mantenible, se propone el siguiente stack
+tecnológico (puedes adaptarlo según las habilidades de tu equipo):
+
+   ●​ Frontend: React.js, Vue.js o Angular (para web). Si se hace una app móvil, React Native
+      o Flutter.
+   ●​ Backend: Node.js (Express), Python (Django/FastAPI) o Java (Spring Boot).
+   ●​ Base de Datos: Relacional (PostgreSQL o MySQL) para mantener la integridad de las
+      transacciones financieras y permisos.
+   ●​ Seguridad y Autenticación: JSON Web Tokens (JWT) u OAuth, idealmente integrando
+      correos institucionales (@veracruz.tecnm.mx) para garantizar que solo alumnos
+      accedan.
+7. Descripción Detallada del Sistema
+El sistema se divide en dos grandes módulos que operan bajo un mismo entorno integrado
+para fortalecer la cohesión comunitaria.
+
+7.1 Módulo de Estudiante (Vendedor)
+Este módulo facilita el modelo C2C (Consumer-to-Consumer) y el Social Commerce:
+
+   1.​ Registro y Perfil: Validación mediante credenciales institucionales.
+   2.​ Carga de Productos (Vendedor): Formulario para subir imágenes, descripción y stock.
+       La visibilidad del producto queda supeditada a la validación digital de permisos.
+   3.​ Gestión de Pedidos (TPS): Dashboard en tiempo real para confirmar solicitudes de
+       compra y actualizar inventarios.
+   4.​ Dashboard de Ventas: Resumen de ganancias, pedidos pendientes y completados.
+   5.​ Mi Inventario: Menú para agregar, editar, pausar o eliminar productos. Control de stock
+       en tiempo real.
+   6.​ Gestión de Pedidos: Panel para aceptar/rechazar solicitudes de compra y marcar
+       productos como entregados.
+   7.​ Mis Permisos: Área para subir requisitos y solicitar la validación del CESA.
+   8.​ Mi Reputación: Visualización de la calificación global obtenida por las reseñas.
+
+7.2 Módulo de Estudiante (Comprador)
+   ●​ Menú Principal (Catálogo): Vista categorizada de productos (comida, papelería,
+      tecnología). Incluye barra de búsqueda con filtros (disponibilidad, precio, mejor
+      calificados).
+   ●​ Mis pedidos: Seguimiento en tiempo real ("Solicitado", "Aceptado", "Listo para entrega").
+   ●​ Carrito de Compras: Resumen de productos a solicitar antes de confirmar.
+   ●​ Mis Reseñas: Espacio para calificar productos y vendedores (Validación de Confianza).
+   ●​ Mi Perfil: Datos del alumno y opción para postularse como vendedor (transición a
+      modelo C2C).
+
+7.3 Módulo Administrativo (CESA)
+Diseñado para la automatización y regulación eficiente basada en datos:
+
+   1.​ Panel de Validación: Lista de espera de solicitudes de venta donde el administrador
+       aprueba o rechaza permisos de forma digital, eliminando el papel.
+   2.​ Métricas MIS: Gráficas sobre volumen de transacciones, categorías más populares y
+       horas de mayor tráfico.
+   3.​ Moderación de Contenido: Herramientas para dar de baja productos no autorizados o
+       sancionar usuarios con baja reputación
+   4.​ Gestión de Usuarios: Catálogo completo de vendedores y compradores activos, con
+       historial de sanciones si aplica.
+7.3 Estructura de Menús (Navegación UX)
+Menú Principal   Submenús / Funciones Clave
+
+
+
+Dashboard        Resumen de ventas recientes, alertas de pedidos y métricas personales.
+
+
+
+Catálogo         Búsqueda por categorías, filtros de precio y productos "poco comunes".
+
+
+
+Mi Tienda        Gestión de inventario, edición de productos y estado de permisos.
+
+
+
+Mis Compras      Historial de pedidos, seguimiento de entregas y buzón de reseñas.
+
+
+
+Gestión CESA     (Solo Admin)    Aprobación de permisos, reportes estadísticos y
+                 moderación.
+
+
+
+Perfil           Configuración de usuario, puntos de entrega preferidos y seguridad.
+8. Modelo de Autogestión Estudiantil (MVP)
+Este modelo está diseñado para una prueba piloto sin presupuesto asignado, apoyándose
+totalmente en el talento interno del instituto bajo la figura de servicio social o residencias
+profesionales.
+
+8.1 Desglose de Desarrollo Inicial (Inversión Única)
+   ●​ Valor de Desarrollo (Talento Interno): $0 MXN. Se asignan 3-4 estudiantes de
+      Ingeniería en Sistemas para el desarrollo de los módulos TPS y CRM.
+   ●​ Configuración de Infraestructura: $1,500 MXN. Costo administrativo por la gestión de
+      cuentas en capas gratuitas (Vercel, Firebase Free Tier) y configuración de seguridad
+      básica.
+   ●​ Capacitación CESA: $2,000 MXN. Talleres de inducción para el manejo del panel de
+      administración y métricas MIS básicas.
+   ●​ Total Inversión Inicial: $3,500 MXN
+
+8.2 Desglose de Operación y Mantenimiento (Costo Mensual)
+   ●​ Hosting y Bases de Datos: $0 MXN. Uso estricto de Free Tiers (límites de tráfico
+      reducidos).
+   ●​ Dominio: $45 MXN. Prorateo mensual de un dominio .com.mx (aprox. $540/año).
+   ●​ Certificado SSL: $0 MXN. Uso de Let’s Encrypt.
+   ●​ Total Gasto Operativo Mensual: $45 MXN
+
+Justificación: Es el escenario de menor riesgo financiero. Es coherente para validar la
+adopción de la plataforma entre los alumnos sin comprometer recursos institucionales. El
+riesgo principal es la inestabilidad si se superan los límites de tráfico gratuito en días de alta
+demanda.
+9. Modelo de Crecimiento y Estabilidad (Mid-Range)
+Este modelo busca profesionalizar la plataforma mediante infraestructura en la nube con pago
+por uso, garantizando que el sistema no se sature durante el inicio de cursos.
+
+9.1 Desglose de Desarrollo Inicial (Inversión Única)
+   ●​ Desarrollo Junior (Contratación Temporal): $45,000 MXN. Pago a un equipo de 2
+      desarrolladores junior por 3 meses para asegurar la arquitectura de información
+      robusta.
+   ●​ Configuración Cloud y Seguridad: $8,500 MXN. Implementación profesional de bases
+      de datos relacionales y protocolos de encriptación de datos estudiantiles.
+   ●​ Capacitación Especializada CESA: $5,000 MXN. Entrenamiento profundo en análisis
+      de datos para la toma de decisiones basada en métricas reales.
+   ●​ Total Inversión Inicial: $58,500 MXN
+
+9.2 Desglose de Operación y Mantenimiento (Costo Mensual)
+   ●​ Servidores Cloud (AWS/Google Cloud): $1,800 MXN. Capacidad escalable para
+      soportar miles de peticiones simultáneas.
+   ●​ Soporte Técnico Preventivo: $2,500 MXN. Póliza de mantenimiento mensual para
+      actualizaciones y parches de seguridad.
+   ●​ Certificado SSL y Dominio: $120 MXN. Certificación comercial y dominio institucional.
+   ●​ Total Gasto Operativo Mensual: $4,420 MXN
+
+Justificación: Ofrece un equilibrio óptimo. Permite la "Optimización de Respuesta" y la
+reducción de "fricción operativa" mencionada en los objetivos del proyecto. Es ideal si el CESA
+busca resultados profesionales con una inversión moderada.
+10. Modelo de Excelencia Institucional (Premium)
+Enfoque de alta disponibilidad diseñado para integrarse como un servicio oficial del ITVER, con
+máxima protección de datos y soporte dedicado.
+
+10.1 Desglose de Desarrollo Inicial (Inversión Única)
+   ●​ Arquitectura y Desarrollo Senior: $120,000 MXN. Desarrollo por una célula
+      profesional externa o equipo senior, garantizando el cumplimiento de estándares
+      internacionales de e-commerce.
+   ●​ Seguridad y Auditoría: $25,000 MXN. Implementación de firewalls avanzados,
+      encriptación de grado bancario y auditoría de vulnerabilidades inicial.
+   ●​ Programa de Capacitación Integral: $12,000 MXN. Formación de administradores y
+      manuales de identidad para vendedores.
+   ●​ Total Inversión Inicial: $157,000 MXN
+
+10.2 Desglose de Operación y Mantenimiento (Costo Mensual)
+   ●​ Servidores Dedicados y Redundancia: $6,500 MXN. Infraestructura con copias de
+      seguridad automáticas y alta disponibilidad (99.9% uptime).
+   ●​ Soporte Técnico 24/7: $8,000 MXN. Equipo de respuesta inmediata ante incidentes o
+      fallos en el campus.
+   ●​ Gestión de Privacidad y Auditoría: $2,500 MXN. Monitoreo constante de políticas de
+      privacidad alineadas con la normativa institucional.
+   ●​ Total Gasto Operativo Mensual: $17,000 MXN
+
+Justificación: Es la opción que posiciona al ITVER como vanguardia en transformación digital.
+Elimina los riesgos de mal uso mediante moderación algorítmica y asegura que la información
+sensible de los estudiantes esté protegida bajo los más altos estándares.
+11. Resumen corporativo
+
+Concepto            Modelo MVP        Modelo Mid-Range   Modelo Premium
+
+
+
+
+Perfil              Bajo Impacto      Crecimiento        Excelencia
+
+
+
+
+Inversión Inicial   $3,500 MXN        $58,500 MXN        $157,000 MXN
+
+
+
+
+Gasto Mensual       $45 MXN           $4,420 MXN         $17,000 MXN
+
+
+
+
+Nivel de Riesgo     Alto (Downtime)   Bajo / Moderado    Mínimo
+

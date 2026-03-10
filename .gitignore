@@ -1,0 +1,12 @@
+# Carpeta de documentación
+/docs
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo

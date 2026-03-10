@@ -1,0 +1,483 @@
+/* ============================================
+   MARKETPLACE ITVER - Estilos Personalizados
+   Colores Institucionales TecNM / ITVER
+   ============================================ */
+
+/* === Variables de Colores Institucionales === */
+:root {
+  --itver-primary: #003366;
+  --itver-primary-light: #004a99;
+  --itver-primary-dark: #001f3f;
+  --itver-secondary: #0077cc;
+  --itver-accent: #00aaff;
+  --itver-gold: #c9a227;
+  --itver-success: #10b981;
+  --itver-warning: #f59e0b;
+  --itver-danger: #ef4444;
+  --itver-gray-50: #f8fafc;
+  --itver-gray-100: #f1f5f9;
+  --itver-gray-200: #e2e8f0;
+  --itver-gray-300: #cbd5e1;
+  --itver-gray-400: #94a3b8;
+  --itver-gray-500: #64748b;
+  --itver-gray-600: #475569;
+  --itver-gray-700: #334155;
+  --itver-gray-800: #1e293b;
+  --itver-gray-900: #0f172a;
+}
+
+/* === Reset y Base === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: var(--itver-gray-800);
+  background-color: var(--itver-gray-50);
+  line-height: 1.6;
+}
+
+/* === Navbar con efecto Glassmorphism === */
+.navbar-glass {
+  backdrop-filter: blur(24px) saturate(1.4);
+  -webkit-backdrop-filter: blur(24px) saturate(1.4);
+  background: rgba(0, 51, 102, 0.92);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* === Hero Section === */
+.hero-gradient {
+  background: linear-gradient(135deg, var(--itver-primary-dark) 0%, var(--itver-primary) 40%, var(--itver-secondary) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-gradient::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 170, 255, 0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-gradient::after {
+  content: '';
+  position: absolute;
+  bottom: -30%;
+  left: -10%;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201, 162, 39, 0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* === Cards === */
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 51, 102, 0.12);
+}
+
+/* === Botones personalizados === */
+.btn-itver {
+  background: linear-gradient(135deg, var(--itver-primary) 0%, var(--itver-secondary) 100%);
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-itver:hover {
+  background: linear-gradient(135deg, var(--itver-primary-light) 0%, var(--itver-accent) 100%);
+  box-shadow: 0 4px 15px rgba(0, 119, 204, 0.4);
+  transform: translateY(-1px);
+}
+
+.btn-itver-outline {
+  background: transparent;
+  color: var(--itver-primary);
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  border: 2px solid var(--itver-primary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-itver-outline:hover {
+  background: var(--itver-primary);
+  color: white;
+}
+
+.btn-itver-white {
+  background: white;
+  color: var(--itver-primary);
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-itver-white:hover {
+  background: var(--itver-gray-100);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* === Badges de estado === */
+.badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.badge-success {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.badge-warning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge-danger {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.badge-info {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.badge-pending {
+  background: #f3e8ff;
+  color: #6b21a8;
+}
+
+/* === Estrellas de rating === */
+.stars {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.star {
+  color: var(--itver-gold);
+}
+
+.star-empty {
+  color: var(--itver-gray-300);
+}
+
+/* === Sidebar === */
+.sidebar {
+  transition: transform 0.3s ease;
+}
+
+.sidebar-overlay {
+  background: rgba(0, 0, 0, 0.5);
+  transition: opacity 0.3s ease;
+}
+
+/* === Tablas === */
+.table-container {
+  overflow-x: auto;
+  border-radius: 0.75rem;
+  border: 1px solid var(--itver-gray-200);
+}
+
+.table-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-container th {
+  background: var(--itver-gray-50);
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--itver-gray-500);
+  border-bottom: 2px solid var(--itver-gray-200);
+}
+
+.table-container td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--itver-gray-100);
+  font-size: 0.875rem;
+}
+
+.table-container tr:hover {
+  background: var(--itver-gray-50);
+}
+
+/* === Formularios === */
+.input-itver {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--itver-gray-200);
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+  background: white;
+}
+
+.input-itver:focus {
+  border-color: var(--itver-secondary);
+  box-shadow: 0 0 0 3px rgba(0, 119, 204, 0.15);
+}
+
+.input-itver.error {
+  border-color: var(--itver-danger);
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15);
+}
+
+/* === Toasts / Notificaciones === */
+.toast-container {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.toast {
+  padding: 1rem 1.5rem;
+  border-radius: 0.5rem;
+  color: white;
+  font-size: 0.875rem;
+  font-weight: 500;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  animation: slideIn 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 24rem;
+}
+
+.toast-success {
+  background: var(--itver-success);
+}
+
+.toast-error {
+  background: var(--itver-danger);
+}
+
+.toast-warning {
+  background: var(--itver-warning);
+  color: var(--itver-gray-800);
+}
+
+.toast-info {
+  background: var(--itver-secondary);
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOut {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+/* === Animaciones de contadores === */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+.animate-delay-100 { animation-delay: 0.1s; }
+.animate-delay-200 { animation-delay: 0.2s; }
+.animate-delay-300 { animation-delay: 0.3s; }
+.animate-delay-400 { animation-delay: 0.4s; }
+
+/* === Scrollbar personalizado === */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--itver-gray-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--itver-gray-400);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--itver-gray-500);
+}
+
+/* === Barras de progreso (para graficas CSS) === */
+.progress-bar {
+  height: 100%;
+  border-radius: 0.25rem;
+  transition: width 1s ease;
+  min-width: 2px;
+}
+
+/* === Metric Cards del Dashboard === */
+.metric-card {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  border: 1px solid var(--itver-gray-200);
+  transition: box-shadow 0.3s ease;
+}
+
+.metric-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 51, 102, 0.08);
+}
+
+/* === Avatar con iniciales === */
+.avatar-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+
+/* === Modal === */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 2rem;
+  max-width: 32rem;
+  width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+  transform: scale(0.95);
+  transition: transform 0.3s ease;
+}
+
+.modal-overlay.active .modal-content {
+  transform: scale(1);
+}
+
+/* === Tabs === */
+.tab-btn {
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--itver-gray-500);
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.tab-btn:hover {
+  color: var(--itver-primary);
+}
+
+.tab-btn.active {
+  color: var(--itver-primary);
+  border-bottom-color: var(--itver-primary);
+}
+
+/* === Responsive helpers === */
+@media (max-width: 768px) {
+  .hero-gradient::before,
+  .hero-gradient::after {
+    display: none;
+  }
+}
+
+/* === Loading Skeleton === */
+.skeleton {
+  background: linear-gradient(90deg, var(--itver-gray-200) 25%, var(--itver-gray-100) 50%, var(--itver-gray-200) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 0.25rem;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
